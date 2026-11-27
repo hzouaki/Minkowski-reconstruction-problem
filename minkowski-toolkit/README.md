@@ -2,6 +2,9 @@
 
 **Build a convex polyhedron from the normals and areas of its facets** (the discrete Minkowski problem), and compute **Blaschke sums** and **mixed bodies** of polyhedra.
 
+Author:  Hamid Zouaki
+          Chouaib Doukkali University
+          Laboratoire Informatique Mathématiques et Leurs Applications (LIMA)
 ```python
 import minkowski_toolkit as mt
 
@@ -69,5 +72,3 @@ python minkowski_toolkit.py mixed examples/bevelled_cube.obj examples/standing_e
 Please cite this repository (URL and release to be filled in at publication); the reference of the accompanying article will be added once available.
 **Licence: to be chosen by the author before publication** (add a `LICENSE` file).
 
-## References
-Minkowski (1897); Alexandrov, *Convex Polyhedra* (2005); Schneider, *Convex Bodies: The Brunn–Minkowski Theory*, 2nd ed. (2014); Firey (1967); Little (1985); Lemordant–Pham Dinh Tao–Zouaki, RAIRO M2AN 27(3) (1993); Zouaki, Pattern Recognition 36 (2003) and Pattern Recognition Letters 24 (2003); Lamberg–Kaasalainen (2001); Barber–Dobkin–Huhdanpaa (1996) for Qhull. Full list in §8 of the notebook.
