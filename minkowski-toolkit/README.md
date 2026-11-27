@@ -79,7 +79,7 @@ The accompanying article is:
 
 > Zouaki, H. *The Minkowski Problem for Convex Polyhedra: A Robust Solver, Stability and Conditioning Analysis.* Manuscript submitted for publication, 2026.
 
-A DOI for this version will be added here after its archiving on Zenodo.
+A DOI for this version will be added here after its archiving.
 
 **Licence:** GNU General Public License, version 3 (GPL-3.0). See the file [`LICENSE`](../LICENSE).
 
