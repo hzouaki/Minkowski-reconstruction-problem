@@ -71,6 +71,15 @@ python minkowski_toolkit.py mixed examples/bevelled_cube.obj examples/standing_e
 
 ## Citation and licence
 
-Please cite this repository (URL and release to be filled in at publication); the reference of the accompanying article will be added once available.
-**Licence: to be chosen by the author before publication** (add a `LICENSE` file).
+If you use this software, please cite it as:
+
+> Zouaki, H. (2026). *minkowski-toolkit: the discrete Minkowski problem for convex polyhedra, with Blaschke sum and mixed body* (version 1.0.0) [Computer software]. Chouaïb Doukkali University. https://github.com/hzouaki/Minkowski-reconstruction-problem
+
+The accompanying article is:
+
+> Zouaki, H. *The Minkowski Problem for Convex Polyhedra: A Robust Solver, Stability and Conditioning Analysis.* Manuscript submitted for publication, 2026.
+
+A DOI for this version will be added here after its archiving on Zenodo.
+
+**Licence:** GNU General Public License, version 3 (GPL-3.0). See the file [`LICENSE`](../LICENSE).
 
