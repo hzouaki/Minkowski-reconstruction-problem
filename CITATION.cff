@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and the accompanying article."
+title: "minkowski-toolkit: the discrete Minkowski problem for convex polyhedra, with Blaschke sum and mixed body"
+type: software
+version: 1.0.0
+date-released: 2026-11-28
+authors:
+  - family-names: Zouaki
+    given-names: Hamid
+    affiliation: "Chouaïb Doukkali University"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/hzouaki/minkowski-reconstruction-problem"
+keywords:
+  - Minkowski problem
+  - convex polyhedra
+  - extended Gaussian image
+  - Newton method
+  - Blaschke sum
+references:
+  - type: software
+    title: "Code and data for \"The Minkowski Problem for Convex Polyhedra: A Robust Solver, Stability and Conditioning Analysis\""
+    version: 1.0.0
+    doi: 10.5281/zenodo.24606478
+    authors:
+      - family-names: Zouaki
+        given-names: Hamid

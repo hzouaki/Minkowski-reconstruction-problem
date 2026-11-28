@@ -1,0 +1,21 @@
+{
+  "title": "minkowski-toolkit: the discrete Minkowski problem for convex polyhedra, with Blaschke sum and mixed body",
+  "upload_type": "software",
+  "description": "<p>Python toolkit for the discrete Minkowski problem: reconstruction of a convex polyhedron from its facet normals and areas (its Extended Gaussian Image), with a reduced Newton solver on a sparse Hessian, and operations on polyhedra (Blaschke sum, mixed body).</p><p>This is the packaged version of the solver. The code and archived results that reproduce the experiments of the accompanying article are archived separately: doi:10.5281/zenodo.24606478.</p>",
+  "creators": [
+    {
+      "name": "Zouaki, Hamid",
+      "affiliation": "Chouaïb Doukkali University"
+    }
+  ],
+  "license": "GPL-3.0-or-later",
+  "language": "eng",
+  "keywords": [
+    "Minkowski problem",
+    "convex polyhedra",
+    "extended Gaussian image",
+    "Newton method",
+    "sparse Hessian",
+    "Blaschke sum"
+  ]
+}
